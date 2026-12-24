@@ -15,10 +15,10 @@ class Student:
     def get_average_grade(self) -> float:
         """Calculate the average grade for the student."""
         if not self.grades:
-            return 0
+            return 0.0
 
         return sum(self.grades.values()) / len(self.grades)
-
+    @staticmethod
     def to_dict(self) -> Dict[str, Any]:
         """Convert the Student instance to a dictionary."""
         return {"name": self.name, "grades": self.grades.copy()}
