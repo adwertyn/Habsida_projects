@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Charlie",
+        "grades": {
+            "History": 100,
+            "Math": 69,
+            "English": 80,
+            "Science": 72,
+            "Art": 87
+        }
+    },
+    {
+        "name": "David",
+        "grades": {
+            "Art": 58,
+            "English": 98,
+            "History": 56
+        }
+    },
+    {
+        "name": "Eva",
+        "grades": {
+            "Art": 96,
+            "English": 54,
+            "History": 93,
+            "Math": 71
+        }
+    },
+    {
+        "name": "Frank",
+        "grades": {
+            "Art": 89,
+            "Math": 90,
+            "English": 63,
+            "Science": 85,
+            "History": 80
+        }
+    },
+    {
+        "name": "Grace",
+        "grades": {
+            "Art": 96,
+            "Science": 75,
+            "Math": 95,
+            "History": 100,
+            "English": 92
+        }
+    },
+    {
+        "name": "Hannah",
+        "grades": {
+            "Art": 71,
+            "History": 65
+        }
+    },
+    {
+        "name": "Bob",
+        "grades": {
+            "Math": 85,
+            "Science": 90,
+            "History": 88
+        }
+    },
+    {
+        "name": "Alice",
+        "grades": {
+            "English": 78,
+            "History": 82,
+            "Math": 92
+        }
+    }
+]
